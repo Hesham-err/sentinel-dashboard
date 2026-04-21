@@ -1,0 +1,55 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sentinel-gradient" x1="96" y1="64" x2="416" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67F7E0"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="sentinel-glow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+  <g filter="url(#sentinel-glow)">
+    <path
+      d="M136 164C146 124 184 104 232 104H342C382 104 418 118 418 158V176H380C372 150 354 142 328 142C298 142 278 154 262 184L236 238C224 278 196 302 154 302H136C112 302 92 290 92 266C92 242 110 228 134 228H156"
+      stroke="url(#sentinel-gradient)"
+      stroke-width="24"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M158 188C164 170 180 160 202 160H230L252 118L278 186H330"
+      stroke="url(#sentinel-gradient)"
+      stroke-width="24"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M288 210C248 240 248 290 288 314C316 332 316 370 288 388C268 402 242 402 220 390"
+      stroke="url(#sentinel-gradient)"
+      stroke-width="24"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M176 344C194 382 228 406 270 410"
+      stroke="url(#sentinel-gradient)"
+      stroke-width="24"
+      stroke-linecap="round"
+    />
+    <path
+      d="M144 382C166 430 214 462 272 468"
+      stroke="url(#sentinel-gradient)"
+      stroke-width="24"
+      stroke-linecap="round"
+    />
+    <path
+      d="M344 332C372 340 392 364 392 398C392 438 362 466 322 466"
+      stroke="url(#sentinel-gradient)"
+      stroke-width="24"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>
